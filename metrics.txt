@@ -1,0 +1,7 @@
+Synthetic demo
+Test observations: 190
+Model MAE: 1.102
+Baseline MAE: 1.040
+Model RMSE: 1.397
+Direction accuracy: 47.9%
+Next-session estimate: 96.35
